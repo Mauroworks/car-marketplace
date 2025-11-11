@@ -1,0 +1,115 @@
+/* === Variables de Color y Tipografía === */
+:root {
+  --bs-primary-rgb: 0, 123, 255; /* Azul primario de Bootstrap */
+  --bs-body-font-family: 'Inter', sans-serif;
+  --bs-body-color: #212529;
+  --bs-body-bg: #f8f9fa; /* Un gris muy claro para el fondo */
+  --card-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  --card-shadow-hover: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+/* === Estilos Globales === */
+body {
+  margin: 0;
+  background-color: var(--bs-body-bg);
+  padding-bottom: 80px; /* Espacio para la barra de navegación inferior */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Restauramos la altura mínima para que el layout ocupe toda la pantalla */
+#root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.page-margin {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* === Componentes === */
+
+/* Hero Section */
+.hero-section {
+  background-color: #ffffff;
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  margin-bottom: 2.5rem;
+  box-shadow: var(--card-shadow);
+}
+
+.hero-section h1 {
+  font-weight: 700;
+}
+
+.search-bar .form-control {
+  border-right: 0;
+  border-radius: 2rem 0 0 2rem;
+  padding-left: 1.5rem;
+}
+
+.search-bar .btn {
+  border-radius: 0 2rem 2rem 0;
+}
+
+/* Tarjetas de Autos */
+.card {
+  border: none;
+  border-radius: 12px;
+  box-shadow: var(--card-shadow);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: var(--card-shadow-hover);
+}
+
+.card-img-top {
+  border-radius: 12px 12px 0 0;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: 600;
+}
+
+.card-text {
+  color: #555;
+}
+
+/* Formularios */
+.form-control {
+  border-radius: 8px;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.25rem rgba(var(--bs-primary-rgb), 0.15);
+  border-color: rgba(var(--bs-primary-rgb), 0.5);
+}
+
+/* Barra de Navegación Inferior */
+.bottom-nav {
+  box-shadow: 0 -2px 10px rgba(0,0,0,0.06);
+  height: 70px;
+}
+
+.bottom-nav .btn,
+.bottom-nav a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 0.8rem;
+  color: #6c757d;
+  background: transparent;
+  border: none;
+}
+
+.bottom-nav .text-primary {
+  font-weight: 600;
+  color: rgb(var(--bs-primary-rgb)) !important;
+}

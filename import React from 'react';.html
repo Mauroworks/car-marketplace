@@ -1,0 +1,59 @@
+import React from 'react';
+
+function Home() {
+  return (
+    <main className="container mt-4 mb-5">
+      <section className="hero-section text-center py-5">
+        <h1>Encuentra tu Auto Perfecto</h1>
+        <p className="lead">Explora nuestra colección de autos usados y nuevos.</p>
+
+        <div className="search-bar mt-4 d-flex justify-content-center">
+          <div className="input-group" style={{ maxWidth: 700 }}>
+            <input type="text" className="form-control" placeholder="Buscar marca, modelo o año..." />
+            <button className="btn btn-primary">Buscar</button>
+          </div>
+        </div>
+      </section>
+
+      <section className="featured-cars py-4">
+        <h2 className="text-center mb-4">Autos Destacados</h2>
+        <div className="row">
+          <div className="col-sm-6 col-md-4 mb-4">
+            <div className="card h-100">
+              <img src="https://via.placeholder.com/600x350" className="card-img-top" alt="Auto 1" />
+              <div className="card-body">
+                <h5 className="card-title">Toyota Camry 2022</h5>
+                <p className="card-text">USD 25,000 · 48,000 km</p>
+                <button className="btn btn-outline-primary">Ver detalles</button>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-sm-6 col-md-4 mb-4">
+            <div className="card h-100">
+              <img src="https://via.placeholder.com/600x350" className="card-img-top" alt="Auto 2" />
+              <div className="card-body">
+                <h5 className="card-title">Honda Civic 2023</h5>
+                <p className="card-text">USD 28,500 · 15,000 km</p>
+                <button className="btn btn-outline-primary">Ver detalles</button>
+              </div>
+            </div>
+          </div>
+
+          <div className="col-sm-6 col-md-4 mb-4">
+            <div className="card h-100">
+              <img src="https://via.placeholder.com/600x350" className="card-img-top" alt="Auto 3" />
+              <div className="card-body">
+                <h5 className="card-title">Volkswagen Golf 2021</h5>
+                <p className="card-text">USD 20,000 · 60,000 km</p>
+                <button className="btn btn-outline-primary">Ver detalles</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+  );
+}
+
+export default Home;
