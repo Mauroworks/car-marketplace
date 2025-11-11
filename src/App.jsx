@@ -1,4 +1,4 @@
-import { Route, BrowserRouter as Router, Routes } from 'react-router-dom';
+import { Route, HashRouter as Router, Routes } from 'react-router-dom';
 import './App.css';
 import Navbar from './components/Navbar.jsx';
 import { CarProvider } from './context/CarContext.jsx';
